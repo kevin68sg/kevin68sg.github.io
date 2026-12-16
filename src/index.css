@@ -147,3 +147,12 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--c-neon); outlin
 :root[data-design="violeta-nocturno"][data-theme="light"] { --c-fondo: #f5f0fb; --c-cristal: rgb(255 255 255 / 0.8); --c-linea: rgb(117 71 166 / 0.28); --c-neon: #7144a0; --c-neon2: #b34778; --c-texto: #281d38; --c-suave: #655672; --glow: 113 68 160; --marco-a: #fff; --marco-b: #eee6f6; }
 :root[data-design="violeta-nocturno"] .marco { border-radius: 2rem; }
 :root[data-design="violeta-nocturno"] .cristal { border-radius: 1.5rem; }
+:root[data-design="marfil-editorial"] .rejilla,
+:root[data-design="marfil-editorial"] .orbe { display: none; }
+:root[data-design="marfil-editorial"] .marco { border-radius: 0.75rem; border-color: var(--c-linea); backdrop-filter: none; box-shadow: none; }
+:root[data-design="marfil-editorial"] .cristal { border-radius: 0.5rem; box-shadow: none; }
+:root[data-design="marfil-editorial"] .font-titulo { font-family: Georgia, "Times New Roman", serif; letter-spacing: -0.025em; text-transform: none; }
+:root[data-design="marfil-editorial"] .boton { border-radius: 0.4rem; background: var(--c-neon); box-shadow: none; }
+:root[data-design="marfil-editorial"] .boton:hover { box-shadow: 0 5px 16px rgb(var(--glow) / 0.16); }
+:root[data-design="marfil-editorial"] .boton.fantasma { background: transparent; box-shadow: none; }
+:root[data-design="marfil-editorial"] .tarjeta:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgb(var(--glow) / 0.08); }
