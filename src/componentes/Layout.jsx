@@ -26,16 +26,16 @@ export default function Layout() {
       <div className="orbe a" aria-hidden="true" />
       <div className="orbe b" aria-hidden="true" />
 
-      <div className="marco flex min-h-[calc(100vh-2.5rem)] flex-col">
-        <header className="flex w-full flex-wrap items-center gap-x-8 gap-y-3 py-7">
+      <div className="site-shell marco flex min-h-[calc(100vh-2.5rem)] flex-col">
+        <header className="site-header flex w-full flex-wrap items-center gap-x-8 gap-y-3 py-7">
           <NavLink
             to="/"
             aria-label="Inicio"
-            className="grid h-10 w-10 place-items-center rounded-full bg-gradient-to-br from-neon to-neon2 font-titulo text-xl font-bold text-fondo shadow-[0_0_16px_rgb(var(--glow)/0.6)]"
+            className="site-mark grid h-10 w-10 place-items-center rounded-full bg-gradient-to-br from-neon to-neon2 font-titulo text-xl font-bold text-fondo shadow-[0_0_16px_rgb(var(--glow)/0.6)]"
           >
             K
           </NavLink>
-          <nav className="flex flex-wrap gap-6 text-sm">
+          <nav className="site-nav flex flex-wrap gap-6 text-sm">
             {enlaces.map((enlace) => (
               <NavLink key={enlace.ruta} to={enlace.ruta} end className={claseEnlace}>
                 {enlace.texto}
@@ -47,11 +47,11 @@ export default function Layout() {
           </div>
         </header>
 
-        <main key={pathname} className="w-full flex-1 py-8">
+        <main key={pathname} className="site-main w-full flex-1 py-8">
           <Outlet />
         </main>
 
-        <footer className="w-full border-t border-linea py-6 text-sm text-suave">
+        <footer className="site-footer w-full border-t border-linea py-6 text-sm text-suave">
           © 2026 Kevin
         </footer>
       </div>

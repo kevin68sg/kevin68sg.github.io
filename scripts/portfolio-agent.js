@@ -3,7 +3,7 @@ import { fileURLToPath } from "node:url";
 import path from "node:path";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const designs = ["verde-cyber", "azul-tecnico", "marfil-editorial", "violeta-nocturno"];
+const designs = ["dark-futuristic", "premium-minimal", "bento-dashboard", "terminal-hacker"];
 const designFile = path.join(root, "src/datos/diseno.js");
 const projectsFile = path.join(root, "src/datos/proyectos.json");
 
@@ -32,12 +32,13 @@ function validUrl(value, label) {
 }
 
 async function updateDesign() {
-  const now = new Date();
-  const day = now.getUTCDay() || 7;
-  now.setUTCDate(now.getUTCDate() + 4 - day);
-  const yearStart = new Date(Date.UTC(now.getUTCFullYear(), 0, 1));
-  const week = Math.ceil((((now - yearStart) / 86400000) + 1) / 7);
-  const chosen = designs[week % designs.length];
+  const monday = new Date();
+  const day = monday.getUTCDay() || 7;
+  monday.setUTCDate(monday.getUTCDate() - day + 1);
+  monday.setUTCHours(0, 0, 0, 0);
+  const rotationStart = Date.UTC(2026, 11, 7); // lunes; mantiene la secuencia entre años
+  const week = Math.floor((monday.getTime() - rotationStart) / 604800000);
+  const chosen = designs[((week % designs.length) + designs.length) % designs.length];
   const previous = await readFile(designFile, "utf8");
   if (previous.includes(`"${chosen}"`)) {
     console.log(`El diseño de esta semana ya está aplicado: ${chosen}`);

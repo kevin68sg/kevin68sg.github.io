@@ -4,7 +4,7 @@ El agente genera propuestas semanales de diseño y procesa solicitudes de conten
 
 ## Diseños semanales
 
-Cada lunes a las 09:00 UTC, GitHub Actions prepara una variante entre `verde-cyber`, `azul-tecnico`, `marfil-editorial` y `violeta-nocturno`. El flujo `Propuesta semanal de diseño` también se puede iniciar manualmente desde la pestaña **Actions**.
+Cada lunes a las 09:00 UTC, GitHub Actions alterna entre cuatro rediseños completos: **Dark Futuristic / AI Developer**, **Minimalista Premium**, **Bento Grid / Dashboard** y **Terminal / Developer Hacker**. Cada propuesta cambia la composición, tipografía, paleta y tarjetas según el estilo. La secuencia avanza semana a semana y vuelve a empezar después del cuarto estilo. El flujo `Propuesta semanal de diseño` también se puede iniciar manualmente desde **Actions**.
 
 ## Añadir, quitar o reordenar proyectos
 

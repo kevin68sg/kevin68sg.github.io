@@ -41,9 +41,9 @@ export default function SobreMi() {
       </div>
 
       <H>Tecnologías</H>
-      <div className="mt-4 grid gap-4 sm:grid-cols-2">
+      <div className="skills-grid mt-4 grid gap-4 sm:grid-cols-2">
         {grupos.map(([g, t], i) => (
-          <div key={g} className="cristal tarjeta aparece p-5" style={{ "--i": i + 1 }}>
+          <div key={g} className="skill-card cristal tarjeta aparece p-5" style={{ "--i": i + 1 }}>
             <h3 className="font-titulo text-xl font-bold uppercase text-neon">{g}</h3>
             <p className="mt-1 text-suave">{t}</p>
           </div>
