@@ -17,7 +17,7 @@ export default function ProyectoDetalle() {
           {p.capturas.map((c) => <img key={c.archivo} src={`${import.meta.env.BASE_URL}capturas/${c.archivo}`} alt={c.alt} className="rounded-lg border border-linea" />)}
         </div>
       )}
-      {bloques.map(([titulo, clave]) => (
+      {bloques.filter(([, clave]) => p[clave]).map(([titulo, clave]) => (
         <div key={clave} className="mt-8">
           <h2 className="font-titulo text-2xl font-bold uppercase text-neon">{titulo}</h2>
           <p className="mt-2 text-suave">{p[clave]}</p>
