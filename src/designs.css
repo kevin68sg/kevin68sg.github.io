@@ -231,8 +231,8 @@
 .scene-project-card small { color: #b8b2c8; font-size: 0.72rem; line-height: 1.35; }
 .scene-caption { margin: -0.5rem 0 0; color: var(--c-suave); font-size: 0.75rem; text-align: center; }
 .scene-loading { display: grid; min-height: 34rem; place-items: center; color: var(--c-suave); }
-@keyframes scene-float-a { to { margin-top: -0.55rem; } }
-@keyframes scene-float-b { to { margin-bottom: -0.7rem; } }
+@keyframes scene-float-a { to { translate: 0 -0.55rem; } }
+@keyframes scene-float-b { to { translate: 0 0.55rem; } }
 
 @media (max-width: 760px) {
   :root[data-design="3d-world"] .hero-copy,
@@ -244,4 +244,48 @@
   .scene-project-card--1 { top: 10%; left: -1%; }
   .scene-project-card--2 { right: -1%; bottom: 10%; }
   .scene-project-card small { font-size: 0.62rem; }
+}
+
+/* Escena orbital ampliada: tarjetas legibles, constelaciones y movimiento contenido. */
+:root[data-design="3d-world"] .site-shell { border-color: rgb(188 160 255 / 0.3); box-shadow: 0 30px 110px rgb(6 3 21 / 0.48), inset 0 1px rgb(255 255 255 / 0.035); }
+:root[data-design="3d-world"] .site-header { position: relative; z-index: 4; }
+:root[data-design="3d-world"] .site-main { min-width: 0; }
+:root[data-design="3d-world"] .hero-section { align-items: center; min-height: 37rem; }
+:root[data-design="3d-world"] .hero-copy { padding: clamp(0.5rem, 1.4vw, 1.25rem); }
+:root[data-design="3d-world"] .hero-copy > p:first-child { border-color: rgb(188 160 255 / 0.32); background: rgb(24 19 48 / 0.62); }
+:root[data-design="3d-world"] .scene-3d { position: relative; width: 100%; filter: drop-shadow(0 26px 52px rgb(0 0 0 / 0.25)); }
+:root[data-design="3d-world"] .scene-stage { height: min(72vh, 43rem); min-height: 36rem; }
+:root[data-design="3d-world"] .scene-stage::before { position: absolute; z-index: -1; inset: 9% 4%; border-radius: 50%; background: radial-gradient(ellipse, rgb(100 76 178 / 0.22), rgb(39 39 105 / 0.1) 42%, transparent 72%); content: ""; filter: blur(26px); }
+:root[data-design="3d-world"] .scene-label { padding: 0.5rem 0.7rem; border: 1px solid rgb(188 160 255 / 0.2); border-radius: 999px; background: rgb(17 13 39 / 0.62); box-shadow: 0 8px 26px rgb(0 0 0 / 0.18); color: #d3c7ef; letter-spacing: 0.12em; backdrop-filter: blur(10px); }
+:root[data-design="3d-world"] .scene-label--top { top: 3%; right: 3%; }
+:root[data-design="3d-world"] .scene-label--bottom { left: 3%; bottom: 3%; }
+:root[data-design="3d-world"] .scene-project-card { width: min(34%, 13.5rem); min-height: 7.3rem; padding: 0.9rem 1rem; border-color: rgb(201 174 255 / 0.38); border-radius: 1rem; background: linear-gradient(145deg, rgb(31 24 61 / 0.88), rgb(12 11 32 / 0.78)); box-shadow: 0 20px 55px rgb(0 0 0 / 0.34), inset 0 1px rgb(255 255 255 / 0.1); }
+:root[data-design="3d-world"] .scene-project-card--1 { left: 0; top: 17%; animation: scene-float-a 6.5s ease-in-out infinite alternate; }
+:root[data-design="3d-world"] .scene-project-card--2 { right: 0; top: 15%; bottom: auto; animation: scene-float-b 7.2s ease-in-out infinite alternate; }
+:root[data-design="3d-world"] .scene-project-card--3 { left: 50%; right: auto; bottom: 10%; width: min(36%, 14rem); transform: perspective(900px) translateX(-50%) rotateY(5deg) rotateX(-4deg) translateZ(52px); animation: scene-float-a 7.8s ease-in-out infinite alternate; }
+:root[data-design="3d-world"] .scene-project-card:hover,
+:root[data-design="3d-world"] .scene-project-card:focus-visible { border-color: rgb(145 220 255 / 0.88); box-shadow: 0 26px 68px rgb(0 0 0 / 0.42), 0 0 34px rgb(83 203 255 / 0.2); }
+:root[data-design="3d-world"] .scene-project-card--3 strong { font-size: clamp(0.92rem, 1.45vw, 1.18rem); }
+:root[data-design="3d-world"] .scene-caption { margin: 0.3rem 0 0; color: #bfb3d8; letter-spacing: 0.02em; }
+:root[data-design="3d-world"] .scene-loading { min-height: 36rem; }
+:root[data-design="3d-world"][data-theme="light"] .scene-label { border-color: rgb(83 63 130 / 0.2); background: rgb(250 248 255 / 0.78); color: #493768; }
+:root[data-design="3d-world"][data-theme="light"] .scene-caption { color: #514768; }
+
+@media (max-width: 760px) {
+  :root[data-design="3d-world"] .hero-section { min-height: 0; }
+  :root[data-design="3d-world"] .hero-copy { padding: 0.25rem; }
+  :root[data-design="3d-world"] .hero-visual { margin-inline: -0.35rem; }
+  :root[data-design="3d-world"] .scene-stage { height: 31rem; min-height: 31rem; }
+  :root[data-design="3d-world"] .scene-label { font-size: 0.55rem; }
+  :root[data-design="3d-world"] .scene-label--top { top: 0.4rem; right: 0.4rem; }
+  :root[data-design="3d-world"] .scene-label--bottom { left: 0.4rem; bottom: 0.4rem; }
+  :root[data-design="3d-world"] .scene-project-card { width: min(46%, 11rem); min-height: 5.9rem; gap: 0.35rem; padding: 0.7rem; border-radius: 0.85rem; }
+  :root[data-design="3d-world"] .scene-project-card--1 { top: 9%; left: 0; }
+  :root[data-design="3d-world"] .scene-project-card--2 { top: 9%; right: 0; }
+  :root[data-design="3d-world"] .scene-project-card--3 { bottom: 9%; left: 50%; right: auto; width: min(58%, 14rem); }
+  :root[data-design="3d-world"] .scene-project-card small { font-size: 0.62rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root[data-design="3d-world"] .scene-project-card { animation: none; }
 }
