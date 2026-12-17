@@ -3,7 +3,7 @@ import { fileURLToPath } from "node:url";
 import path from "node:path";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const designs = ["soft-bento", "terminal-console", "developer-dashboard", "neon-dev-showcase", "cosmic-world"];
+const designs = ["soft-bento", "terminal-console", "developer-dashboard", "neon-dev-showcase", "3d-world"];
 const designFile = path.join(root, "src/datos/diseno.js");
 const projectsFile = path.join(root, "src/datos/proyectos.json");
 

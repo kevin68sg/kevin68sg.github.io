@@ -4,7 +4,7 @@ El agente genera propuestas semanales de diseño y procesa solicitudes de conten
 
 ## Diseños semanales
 
-Cada lunes a las 09:00 UTC, GitHub Actions propone un estilo inspirado en las cinco referencias: **Bento suave**, **Terminal**, **Dashboard de desarrollador**, **Neón de código** y **Mundo cósmico**. Cambian la composición y el lenguaje visual, no solo el color. La secuencia avanza una opción cada semana y vuelve a empezar después del quinto estilo. El flujo `Propuesta semanal de diseño` también se puede iniciar manualmente desde **Actions**.
+Cada lunes a las 09:00 UTC, GitHub Actions propone un estilo inspirado en las cinco referencias: **Bento suave**, **Terminal**, **Dashboard de desarrollador**, **Neón de código** y **Escena 3D orbital en WebGL**. Cambian la composición y el lenguaje visual, no solo el color. La secuencia avanza una opción cada semana y vuelve a empezar después del quinto estilo. El flujo `Propuesta semanal de diseño` también se puede iniciar manualmente desde **Actions**.
 
 ## Añadir, quitar o reordenar proyectos
 

@@ -1,4 +1,8 @@
+import { lazy, Suspense } from "react";
 import { Link } from "react-router-dom";
+import { proyectos } from "../datos/proyectos.js";
+import { disenoActivo } from "../datos/diseno.js";
+const Escena3D = lazy(() => import("../componentes/Escena3D.jsx"));
 import Redes from "../componentes/Redes.jsx";
 import Escribiendo from "../componentes/Escribiendo.jsx";
 
@@ -42,7 +46,7 @@ export default function Inicio() {
             <Redes />
           </div>
         </div>
-        <div className="hero-visual aparece" style={{ "--i": 3 }}><Foto /></div>
+        <div className="hero-visual aparece" style={{ "--i": 3 }}>{disenoActivo === "3d-world" ? <Suspense fallback={<div className="scene-loading">Preparando la escena 3D…</div>}><Escena3D projects={proyectos} /></Suspense> : <Foto />}</div>
       </section>
 
       <section className="skills-section mt-16">
