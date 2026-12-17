@@ -1,2 +1,2 @@
-// El agente semanal actualiza este valor y abre un PR para revisar el nuevo diseño.
-export const disenoActivo = "premium-minimal";
+// El agente semanal activa el diseño que propone en cada PR.
+export const disenoActivo = "soft-bento";
