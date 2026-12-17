@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { proyectos } from "../datos/proyectos.js";
 import { disenoActivo } from "../datos/diseno.js";
 const Escena3D = lazy(() => import("../componentes/Escena3D.jsx"));
+const TerminalInicio = lazy(() => import("./TerminalInicio.jsx"));
 import Redes from "../componentes/Redes.jsx";
 import Escribiendo from "../componentes/Escribiendo.jsx";
 
@@ -25,6 +26,10 @@ const sabe = [
 ];
 
 export default function Inicio() {
+  if (disenoActivo === "terminal-console") {
+    return <Suspense fallback={<div className="terminal-panel">Cargando perfil…</div>}><TerminalInicio projects={proyectos} /></Suspense>;
+  }
+
   return (
     <>
       <section className="hero-section grid items-center gap-10 py-6 md:grid-cols-[1.2fr_1fr]">
