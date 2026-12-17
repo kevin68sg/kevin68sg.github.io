@@ -3,6 +3,7 @@ const grupos = [
   ["Frontend", "JavaScript · HTML5 · CSS3 · Tailwind CSS · React Query · React Router"],
   ["Backend y datos", "APIs REST · PHP (MVC) · MySQL · SQL Server"],
   ["Cloud e IA", "Azure · Azure Entra ID · Azure OpenAI"],
+  ["Automatización y agentes", "Tareas programadas · GitHub Actions · Agentes de software"],
   ["Herramientas", "GitHub · Visual Studio · VS Code · SSMS · Vite · npm"],
   ["Actualmente aprendiendo", "Python · IA · Big Data"],
 ];
@@ -41,9 +42,9 @@ export default function SobreMi() {
       </div>
 
       <H>Tecnologías</H>
-      <div className="mt-4 grid gap-4 sm:grid-cols-2">
+      <div className="skills-grid mt-4 grid gap-4 sm:grid-cols-2">
         {grupos.map(([g, t], i) => (
-          <div key={g} className="cristal tarjeta aparece p-5" style={{ "--i": i + 1 }}>
+          <div key={g} className="skill-card cristal tarjeta aparece p-5" style={{ "--i": i + 1 }}>
             <h3 className="font-titulo text-xl font-bold uppercase text-neon">{g}</h3>
             <p className="mt-1 text-suave">{t}</p>
           </div>

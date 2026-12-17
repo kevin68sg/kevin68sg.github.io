@@ -1,4 +1,9 @@
+import { lazy, Suspense } from "react";
 import { Link } from "react-router-dom";
+import { proyectos } from "../datos/proyectos.js";
+import { disenoActivo } from "../datos/diseno.js";
+const Escena3D = lazy(() => import("../componentes/Escena3D.jsx"));
+const TerminalInicio = lazy(() => import("./TerminalInicio.jsx"));
 import Redes from "../componentes/Redes.jsx";
 import Escribiendo from "../componentes/Escribiendo.jsx";
 
@@ -7,7 +12,7 @@ const frases = ["React", "TypeScript", ".NET", "SQL Server"];
 
 function Foto() {
   return (
-    <div className="cristal escaner mx-auto max-w-sm overflow-hidden p-2 shadow-[0_0_40px_rgb(var(--glow)/0.3)]">
+    <div className="hero-photo cristal escaner mx-auto max-w-sm overflow-hidden p-2 shadow-[0_0_40px_rgb(var(--glow)/0.3)]">
       <img src={`${import.meta.env.BASE_URL}foto.jpg`} alt="Kevin Santiago, desarrollador web" width="640" height="640" className="aspect-square w-full rounded-xl object-cover" />
     </div>
   );
@@ -21,10 +26,14 @@ const sabe = [
 ];
 
 export default function Inicio() {
+  if (disenoActivo === "terminal-console") {
+    return <Suspense fallback={<div className="terminal-panel">Cargando perfil…</div>}><TerminalInicio projects={proyectos} /></Suspense>;
+  }
+
   return (
     <>
-      <section className="grid items-center gap-10 py-6 md:grid-cols-[1.2fr_1fr]">
-        <div>
+      <section className="hero-section grid items-center gap-10 py-6 md:grid-cols-[1.2fr_1fr]">
+        <div className="hero-copy">
           <p className="aparece inline-flex items-center gap-2 rounded-full border border-linea px-3 py-1 text-sm" style={{ "--i": 0 }}>
             <span className="h-2.5 w-2.5 rounded-full bg-neon shadow-[0_0_10px_var(--c-neon)]" /> Disponible para nuevas oportunidades
             <span className="text-suave">· Madrid · Remoto · Híbrido</span>
@@ -42,14 +51,14 @@ export default function Inicio() {
             <Redes />
           </div>
         </div>
-        <div className="aparece" style={{ "--i": 3 }}><Foto /></div>
+        <div className="hero-visual aparece" style={{ "--i": 3 }}>{disenoActivo === "3d-world" ? <Suspense fallback={<div className="scene-loading">Preparando la escena 3D…</div>}><Escena3D projects={proyectos} /></Suspense> : <Foto />}</div>
       </section>
 
-      <section className="mt-16">
+      <section className="skills-section mt-16">
         <h2 className="font-titulo text-4xl font-bold uppercase">Lo que sé hacer</h2>
-        <div className="mt-6 grid gap-4 sm:grid-cols-2">
+        <div className="skills-grid mt-6 grid gap-4 sm:grid-cols-2">
           {sabe.map(([t, d], i) => (
-            <div key={t} className="cristal tarjeta aparece p-5" style={{ "--i": i + 1 }}>
+            <div key={t} className="skill-card cristal tarjeta aparece p-5" style={{ "--i": i + 1 }}>
               <h3 className="font-titulo text-2xl font-bold uppercase text-neon">{t}</h3>
               <p className="mt-2 text-suave">{d}</p>
             </div>

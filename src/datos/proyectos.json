@@ -28,5 +28,20 @@
     "arquitectura": "PHP con patrón MVC sobre MySQL.",
     "retos": "Coordinar el trabajo en equipo y estructurar el código con MVC.",
     "resultado": "Aplicación desplegada y accesible en línea."
+  },
+  {
+    "slug": "agente-automatizacion-portafolio",
+    "nombre": "Agente de automatización del portafolio",
+    "resumen": "Agente con Node.js y GitHub Actions que propone diseños semanales y prepara cambios de proyectos mediante pull requests revisables.",
+    "tecnologias": ["Node.js", "JavaScript", "GitHub Actions", "GitHub Issues", "YAML"],
+    "repositorio": "https://github.com/kevin68sg/Agente-portafolio",
+    "demo": null,
+    "capturas": [],
+    "problema": "Mantener el diseño del portafolio renovado y gestionar cambios de proyectos con un proceso ordenado y revisable.",
+    "solucion": "Un script de Node.js elige un diseño en la tarea semanal o valida una solicitud para añadir, quitar o reordenar proyectos. GitHub Actions prepara un pull request en borrador para revisar los cambios antes de publicarlos.",
+    "responsabilidad": "Diseño e implementación del agente, el script, los formularios de GitHub Issues, los workflows de GitHub Actions y su documentación.",
+    "arquitectura": "Tarea programada o formulario de GitHub Issues → GitHub Actions → script de Node.js → pull request en borrador → revisión y despliegue en GitHub Pages.",
+    "retos": "Mantener una rotación semanal estable y validar las solicitudes de proyectos y sus enlaces sin publicar cambios antes de revisarlos.",
+    "resultado": "Automatización que propone un estilo diferente cada semana y facilita gestionar los proyectos desde GitHub, manteniendo la revisión manual antes del despliegue."
   }
 ]
