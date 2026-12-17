@@ -34,7 +34,7 @@
     "nombre": "Agente de automatización del portafolio",
     "resumen": "Agente con Node.js y GitHub Actions que propone diseños semanales y prepara cambios de proyectos mediante pull requests revisables.",
     "tecnologias": ["Node.js", "JavaScript", "GitHub Actions", "GitHub Issues", "YAML"],
-    "repositorio": "https://github.com/kevin68sg/kevin68sg.github.io/blob/main/AGENTE-PORTAFOLIO.md",
+    "repositorio": "https://github.com/kevin68sg/Agente-portafolio",
     "demo": null,
     "capturas": [],
     "problema": "Mantener el diseño del portafolio renovado y gestionar cambios de proyectos con un proceso ordenado y revisable.",
