@@ -15,3 +15,10 @@ Los slugs actuales son `cognopeoplehub` y `asignaciones-fp`. El slug de un proye
 ## Privacidad y límites
 
 La automatización no publica directamente ni inventa datos del proyecto. Los PRs de contenido solo modifican `src/datos/proyectos.json`; el semanal cambia la variante visual activa. El formulario no sube imágenes: las capturas se pueden añadir después en `public/capturas/` y asociar en el JSON.
+
+## Código del agente
+
+- [Script principal](scripts/portfolio-agent.js)
+- [Tarea de diseño semanal](.github/workflows/agent-weekly.yml)
+- [Flujo de solicitudes de proyectos](.github/workflows/agent-request.yml)
+- [Formulario de cambio de contenido](.github/ISSUE_TEMPLATE/cambio-portafolio.yml)

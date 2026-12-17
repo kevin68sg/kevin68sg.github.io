@@ -3,6 +3,7 @@ const grupos = [
   ["Frontend", "JavaScript · HTML5 · CSS3 · Tailwind CSS · React Query · React Router"],
   ["Backend y datos", "APIs REST · PHP (MVC) · MySQL · SQL Server"],
   ["Cloud e IA", "Azure · Azure Entra ID · Azure OpenAI"],
+  ["Automatización y agentes", "Tareas programadas · GitHub Actions · Agentes de software"],
   ["Herramientas", "GitHub · Visual Studio · VS Code · SSMS · Vite · npm"],
   ["Actualmente aprendiendo", "Python · IA · Big Data"],
 ];
